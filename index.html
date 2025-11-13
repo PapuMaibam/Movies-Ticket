@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Ticket Booking</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Movie Ticket Booking</h2>
+
+    <select id="movie" class="movie-select">
+      <option value="250">Avengers: Endgame (₹250)</option>
+      <option value="200">Spider-Man: No Way Home (₹200)</option>
+      <option value="180">Inception (₹180)</option>
+      <option value="150">The Batman (₹150)</option>
+    </select>
+
+    <div class="screen"></div>
+
+    <div class="seat-container" id="seatContainer"></div>
+
+    <div class="legend">
+      <div><div class="seat"></div> Available</div>
+      <div><div class="seat selected"></div> Selected</div>
+      <div><div class="seat occupied"></div> Occupied</div>
+    </div>
+
+    <div class="summary">
+      <p>Seats Selected: <span id="count">0</span></p>
+      <p>Total Price: ₹<span id="total">0</span></p>
+    </div>
+
+    <button class="book-btn" onclick="bookNow()">Book Now</button>
+  </div>
+</body>
+</html>
